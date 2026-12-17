@@ -1,0 +1,152 @@
+/* Start Global Style */
+*{
+
+    box-sizing: border-box;
+}
+.container{
+    width:90%;
+    margin :auto;
+    background-color: 	#FDF7F2;
+    
+}
+.text-center{
+    text-align: center;
+}
+.a-textDeco{
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    color:	#FFFFFF;
+    background-color: #8F1F2A;
+    border: 1px solid transparent;
+    border-radius: 10%;
+    padding:10px;
+}
+.clear-fix{
+    clear:both;
+}
+.button-style{
+  
+}
+.section__h2{
+color:#B92735 ;
+    text-align: left;
+    padding:40px 20px 20px 40px;
+
+}
+
+/* Start Header Style */
+
+.header{
+
+    padding:10px;
+}
+.header h1{
+    color:#B92735;
+}
+.header h2{
+    color:	#55504D;
+}
+
+/* Start About me Style */
+.about-me{
+    background-color: 	#FDF7F2;
+    padding-bottom: 20px;
+
+}
+.about-me h2{
+    
+}
+.about-me img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    float: left;
+    margin: 10px 60px 
+
+}
+
+.about-me p {
+  text-align: left;
+  line-height: 2;
+  font-size: 22px;
+  color: 	#55504D;
+}
+.about-me button{
+    width: 200px;
+    height: 50px;
+    border-radius: 10%;
+}
+
+.imgp {
+width: 100%;
+overflow:auto;
+}
+.heighlited-text{
+    color:#8F1F2A;
+}
+/* Start Skills Style */
+.skills{
+margin-bottom: 20px;
+}
+.card{
+    background-color:#8F1F2A;
+    width:23%;
+    border: 30px solid #B92735;
+    border-radius: 10%; 
+    display:inline-block;
+    margin-bottom: 20px;
+
+
+}
+.card h3{
+    color:#FFFFFF;
+}
+.card p{
+    color:	#FDF7F2;
+}
+/* Start Experience Style */
+
+.e-card{
+    padding: 25px;
+    border-left:10px solid #8F1F2A;
+    border-bottom:10px solid #FDF7F2;
+    border-top:10px solid #FDF7F2;
+    display:inline-block;
+    margin: 10px;
+}
+.e-card img{
+    float:left;
+    width:100px;
+
+}
+.e-card h3{
+    padding: 25px;
+    float:left;
+    display: inline-block;
+    color: #8F1F2A;
+}
+.e-card p{
+    padding:  0px 40px;
+    text-align: left;
+    line-height: 2;
+    color: 	#55504D;
+    font-size: 20px;
+}
+/* Start Contact Style */
+.contact p {
+font-size:20px;
+    line-height: 2;
+    font-size: 22px;
+    color: 	#55504D;
+}
+/* Start Footer style */
+.footer{
+    width:100%;
+    background-color: #8F1F2A;
+    height: 100px;
+}
+.footer p{
+    color: #FDF7F2;
+    padding:40px;
+}
